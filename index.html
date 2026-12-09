@@ -3,112 +3,140 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Still — a film camera for iPhone</title>
-<meta name="description" content="Film looks you see in the viewfinder before you shoot, and a clean original you can re-develop any time. Coming soon to iPhone.">
-<meta name="theme-color" content="#0d0c0a">
-<meta property="og:title" content="Still — a film camera for iPhone">
-<meta property="og:description" content="Film looks you see before you shoot. Coming soon to iPhone.">
+<title>Still: pick a colour, get the look</title>
+<meta name="description" content="Still is an iPhone camera that builds a film look live around a colour you choose, and keeps every original. Coming soon.">
+<meta name="theme-color" content="#fafcfc">
+<meta property="og:title" content="Still: pick a colour, get the look">
+<meta property="og:description" content="An iPhone camera that builds the look live around a colour you choose. Coming soon.">
 <meta property="og:image" content="https://stillcamera.app/img/og.jpg">
 <meta property="og:url" content="https://stillcamera.app/">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/archivo-narrow-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="landing.css">
 </head>
 <body>
-<div class="grain" aria-hidden="true"></div>
-
-<header class="top">
-  <a class="brand" href="#"><img src="img/icon.png" alt="" width="28" height="28">STILL</a>
-  <a class="pill" href="#notify">Get notified</a>
+<header class="edge">
+  <a class="mark" href="./" aria-label="Still, home"><img src="img/icon.png" alt="" width="26" height="26">Still</a>
+  <span class="edge-note">Camera for iPhone · coming soon</span>
+  <a class="edge-link" href="support.html">Support</a>
 </header>
 
 <main>
-  <section class="hero">
-    <div class="hero-copy">
-      <p class="kicker"><span class="dot"></span>Coming soon to iPhone</p>
-      <h1>Every shot,<br><em>developed like film.</em></h1>
-      <p class="lede">Still puts film looks right in the viewfinder, so you see the photo before you take it. And every shot keeps a clean original, so you can develop it again whenever you like.</p>
-      <div class="ctas">
-        <a class="button" href="mailto:support@stillcamera.app?subject=Tell%20me%20when%20Still%20launches&amp;body=Hi!%20Send%20me%20a%20note%20when%20Still%20is%20on%20the%20App%20Store.">Tell me when it launches</a>
-        <a class="link" href="#looks">See it in action ↓</a>
+  <section class="table" aria-labelledby="title">
+    <figure class="slide">
+      <div class="mat">
+        <img id="photo" src="img/dynamic/warm.jpg" alt="Demo scene, a mountain lake at dusk, developed by Dynamic with Warm leading" width="720" height="960">
+        <span class="crop tl" aria-hidden="true"></span><span class="crop tr" aria-hidden="true"></span><span class="crop bl" aria-hidden="true"></span><span class="crop br" aria-hidden="true"></span>
       </div>
-      <p class="fine">No account. No ads. No tracking. Your photos stay on your iPhone.</p>
-    </div>
-    <div class="hero-phone">
-      <div class="phone">
-        <img src="img/01-camera.jpg" alt="Still's viewfinder with a mountain lake scene" width="660" height="1434">
-        <img class="swap a" src="img/02-looks.jpg" alt="" width="660" height="1434" aria-hidden="true">
-        <img class="swap b" src="img/05-digicam.jpg" alt="" width="660" height="1434" aria-hidden="true">
+      <figcaption>
+        <output id="readout" class="readout" for="book" aria-live="polite">LIVE · WARM +39% · TINT 4 · CONTRAST +46%</output>
+        <span class="note">The app’s demo scene, developed by Still’s own Dynamic engine. Not a filter preview.</span>
+      </figcaption>
+    </figure>
+
+    <div class="book" id="book">
+      <div class="strip cover">
+        <h1 id="title">Pick a colour.<br>Still builds the look around&nbsp;it.</h1>
+        <p>Dynamic develops the scene live, several times a second, around the colour you lead with. You see it before you press the shutter.</p>
+        <p class="short">Developed live, before you press the shutter.</p>
       </div>
-      <p class="caption"><span class="cap a">Original</span><span class="cap b">Colorify</span><span class="cap c">Digicam ’26</span></p>
+
+      <div class="fan" role="radiogroup" aria-label="Lead colour">
+        <button class="gel" role="radio" aria-checked="true"  data-key="warm"   data-read="WARM +39% · TINT 4"   style="--g:#f2b632; --i:0"><span class="tab"><b>85</b><span class="name">Warm</span><small>hue · lift +1.5</small></span></button>
+        <button class="gel" role="radio" aria-checked="false" data-key="sunset" data-read="SUNSET +30% · TINT 6" style="--g:#ef7a2c; --i:1"><span class="tab"><b>62</b><span class="name">Sunset</span><small>hue · lift 0</small></span></button>
+        <button class="gel" role="radio" aria-checked="false" data-key="rose"   data-read="ROSE +30% · TINT 6"   style="--g:#e5607e; --i:2"><span class="tab"><b>355</b><span class="name">Rose</span><small>hue · lift +1</small></span></button>
+        <button class="gel" role="radio" aria-checked="false" data-key="night"  data-read="NIGHT +30% · TINT 6"  style="--g:#6f4fc2; --i:3"><span class="tab"><b>305</b><span class="name">Night</span><small>hue · lift −4</small></span></button>
+        <button class="gel" role="radio" aria-checked="false" data-key="cold"   data-read="COLD +30% · TINT 6"   style="--g:#3d76d6; --i:4"><span class="tab"><b>275</b><span class="name">Cold</span><small>hue · lift 0</small></span></button>
+        <button class="gel" role="radio" aria-checked="false" data-key="teal"   data-read="TEAL +45% · TINT 2"   style="--g:#12968e; --i:5"><span class="tab"><b>205</b><span class="name">Teal</span><small>hue · lift 0</small></span></button>
+        <button class="gel" role="radio" aria-checked="false" data-key="green"  data-read="GREEN +35% · TINT 5"  style="--g:#55a43a; --i:6"><span class="tab"><b>140</b><span class="name">Green</span><small>hue · lift +0.5</small></span></button>
+        <svg class="rivet" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#2a2e31"/><circle cx="12" cy="12" r="7.5" fill="none" stroke="#6d7479" stroke-width="1.5"/><circle cx="12" cy="12" r="3" fill="#f9fbfb"/></svg>
+      </div>
+
+      <div class="strip back">
+        <a class="launch" href="mailto:support@stillcamera.app?subject=Tell%20me%20when%20Still%20launches&amp;body=Send%20me%20a%20note%20when%20Still%20is%20on%20the%20App%20Store.">Tell me when it launches</a>
+        <span>One email on launch day. No list, no tracking.</span>
+      </div>
     </div>
   </section>
 
-  <div class="strip" aria-hidden="true"><span>STILL 400</span><span>▸ 1</span><span>1A</span><span>▸ 2</span><span>2A</span><span>STILL 400</span><span>▸ 3</span><span>3A</span><span>▸ 4</span><span>4A</span><span>STILL 400</span><span>▸ 5</span><span>5A</span><span>▸ 6</span></div>
-
-  <section id="looks" class="section">
-    <p class="label">01 — Looks</p>
-    <h2>See the look <em>before</em> you press the shutter.</h2>
-    <p class="sub">Every look runs live. Swipe across the photo to change it, hold the look button to compare with the original, and keep your favourites one swipe away.</p>
-    <div class="cards">
-      <article class="card">
-        <h3>Live film looks</h3>
-        <p>Grade the scene while you frame it, not afterwards. Set how strong each look is, and Still learns which ones you reach for.</p>
-      </article>
-      <article class="card feature">
-        <h3>Dynamic</h3>
-        <p>A look built from the scene in front of you, several times a second. Pick the colour that leads and Still shapes everything around it.</p>
-        <ul class="swatches" aria-label="Dynamic colours">
-          <li style="--c:#d9a63a">Warm</li><li style="--c:#d77a3c">Sunset</li><li style="--c:#d77895">Rose</li><li style="--c:#8f73c9">Night</li><li style="--c:#5f8fd6">Cold</li><li style="--c:#3e9e9a">Teal</li><li style="--c:#6fa35a">Green</li>
-        </ul>
-      </article>
-      <article class="card">
-        <h3>The original stays</h3>
-        <p>Every photo keeps its untouched original. Change the look, the crop or the film later in Photo Lab. Nothing is ever overwritten.</p>
-      </article>
+  <section class="compare" aria-labelledby="orig">
+    <div class="compare-copy">
+      <h2 id="orig">The original is never touched.</h2>
+      <p>Every photo keeps the frame exactly as the sensor saw it. Change the colour, the look or the crop later in Photo Lab and save a new copy. Drag to see both.</p>
+    </div>
+    <div class="ba" style="--split:50">
+      <img src="img/dynamic/original.jpg" alt="The demo scene as captured, before any look" width="720" height="960" loading="lazy">
+      <img class="after" src="img/dynamic/night.jpg" alt="The same frame developed with Night leading" width="720" height="960" loading="lazy">
+      <span class="ba-label l">Original</span><span class="ba-label r">Night</span>
+      <span class="grip" aria-hidden="true"><svg viewBox="0 0 32 32"><circle cx="16" cy="16" r="15" fill="#fafcfc"/><path d="M13 11l-5 5 5 5M19 11l5 5-5 5" fill="none" stroke="#141617" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      <input type="range" min="0" max="100" value="50" aria-label="Compare the original with the Night look">
     </div>
   </section>
 
-  <section class="gallery" aria-label="Screens">
-    <figure><div class="phone small"><img src="img/01-camera.jpg" alt="The viewfinder with exposure readout and composition grid" loading="lazy" width="660" height="1434"></div><figcaption>The viewfinder</figcaption></figure>
-    <figure><div class="phone small"><img src="img/02-looks.jpg" alt="Choosing a film look from the look strip" loading="lazy" width="660" height="1434"></div><figcaption>Pick a look</figcaption></figure>
-    <figure><div class="phone small"><img src="img/03-photo-lab.jpg" alt="Photo Lab re-developing a photo with a different look" loading="lazy" width="660" height="1434"></div><figcaption>Photo Lab</figcaption></figure>
-    <figure><div class="phone small"><img src="img/04-frame.jpg" alt="Cropping and straightening in Photo Lab" loading="lazy" width="660" height="1434"></div><figcaption>Frame &amp; straighten</figcaption></figure>
-    <figure><div class="phone small"><img src="img/05-digicam.jpg" alt="Digicam mode with an orange date stamp" loading="lazy" width="660" height="1434"></div><figcaption>Digicam mode</figcaption></figure>
+  <section class="sheet" aria-labelledby="spec">
+    <h2 id="spec">Everything else on the sheet.</h2>
+    <dl>
+      <div><dt>Looks</dt><dd>Film looks applied live in the viewfinder. Swipe the photo to change one, hold to compare, set how strong it is.</dd></div>
+      <div><dt>Exposure</dt><dd>Shutter or ISO priority, or fully manual. Tap to focus, meter somewhere else, lock AE/AF.</dd></div>
+      <div><dt>Focus aids</dt><dd>Focus peaking, highlight zebras, a histogram and a horizon level.</dd></div>
+      <div><dt>RAW</dt><dd>RAW, ProRAW and Smart RAW, kept alongside the look.</dd></div>
+      <div><dt>Drive</dt><dd>Burst, time-lapse, HDR brackets, panorama, focus stacking, night stacking, long exposure and light trails.</dd></div>
+      <div><dt>Digicam</dt><dd>A 2004 compact: small-sensor colour, blown highlights and the orange date stamp.</dd></div>
+      <div><dt>Map</dt><dd>Where you stood and which way you faced, with the light and weather at the time. Off until you turn it on.</dd></div>
+      <div><dt>Privacy</dt><dd>No account, no ads, no analytics. Photos stay on your iPhone. <a href="privacy.html">Privacy policy</a></dd></div>
+    </dl>
   </section>
 
-  <section class="section">
-    <p class="label">02 — Control</p>
-    <h2>Simple when you want it.<br><em>Manual when you don’t.</em></h2>
-    <div class="grid">
-      <div><h3>Full manual</h3><p>Shutter and ISO priority or fully manual. Tap to focus, meter somewhere else, lock AE/AF.</p></div>
-      <div><h3>Focus peaking &amp; zebras</h3><p>See what’s sharp and what’s about to clip, live, with a histogram and a horizon level.</p></div>
-      <div><h3>Night &amp; long exposure</h3><p>Stacked night shots, smooth water, light trails, focus stacking, panoramas and HDR brackets.</p></div>
-      <div><h3>RAW when it matters</h3><p>RAW and ProRAW alongside the look, so the negative is always there to go back to.</p></div>
-      <div><h3>2000s digicam</h3><p>Shoot like a compact from 2004: small-sensor colour, blown highlights, a little noise and that orange date stamp.</p></div>
-      <div><h3>Where you stood</h3><p>Turn on locations to see each shot on a map with the direction you faced, plus the light and weather at the time.</p></div>
+  <section class="close" aria-labelledby="last">
+    <div class="strip backcover">
+      <svg class="hole" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#2a2e31"/><circle cx="12" cy="12" r="7.5" fill="none" stroke="#6d7479" stroke-width="1.5"/><circle cx="12" cy="12" r="3" fill="#f9fbfb"/></svg>
+      <h2 id="last">Be there the day it lands.</h2>
+      <p>Still is free to download. Still Pro unlocks every look and tool, with a week to try it first.</p>
+      <a class="launch" href="mailto:support@stillcamera.app?subject=Tell%20me%20when%20Still%20launches&amp;body=Send%20me%20a%20note%20when%20Still%20is%20on%20the%20App%20Store.">Tell me when it launches</a>
     </div>
-  </section>
-
-  <section class="section quiet">
-    <p class="label">03 — Yours</p>
-    <h2>Private by design.</h2>
-    <p class="sub">Still has no account, no ads and no analytics. Your photos are processed on your iPhone and never uploaded. <a href="privacy.html">Read the privacy policy</a>.</p>
-  </section>
-
-  <section id="notify" class="final">
-    <img src="img/icon.png" alt="" width="88" height="88">
-    <h2>Be first to shoot with Still.</h2>
-    <p class="sub">Free to start, with every look and tool in Still Pro to try free for a week. Drop us a line and we’ll tell you the day it lands.</p>
-    <a class="button" href="mailto:support@stillcamera.app?subject=Tell%20me%20when%20Still%20launches&amp;body=Hi!%20Send%20me%20a%20note%20when%20Still%20is%20on%20the%20App%20Store.">Tell me when it launches</a>
+    <div class="slides">
+      <figure><div class="mat small"><img src="img/01-camera.jpg" alt="Still's viewfinder with exposure readout and thirds grid" width="660" height="1434" loading="lazy"><span class="crop tl" aria-hidden="true"></span><span class="crop tr" aria-hidden="true"></span><span class="crop bl" aria-hidden="true"></span><span class="crop br" aria-hidden="true"></span></div><figcaption>The viewfinder</figcaption></figure>
+      <figure><div class="mat small"><img src="img/05-digicam.jpg" alt="Digicam mode with the orange date stamp" width="660" height="1434" loading="lazy"><span class="crop tl" aria-hidden="true"></span><span class="crop tr" aria-hidden="true"></span><span class="crop bl" aria-hidden="true"></span><span class="crop br" aria-hidden="true"></span></div><figcaption>Digicam mode</figcaption></figure>
+    </div>
   </section>
 </main>
 
 <footer class="foot">
-  <span class="brand small"><img src="img/icon.png" alt="" width="20" height="20">STILL</span>
-  <nav><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="mailto:support@stillcamera.app">Contact</a></nav>
-  <span class="muted">© 2026 Still</span>
+  <span>© 2026 Still</span>
+  <nav aria-label="Footer"><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="mailto:support@stillcamera.app">support@stillcamera.app</a></nav>
 </footer>
+
+<script>
+(() => {
+  const photo = document.getElementById('photo'), readout = document.getElementById('readout');
+  const gels = [...document.querySelectorAll('.gel')];
+  const cache = {};
+  gels.forEach(g => { const i = new Image(); i.src = `img/dynamic/${g.dataset.key}.jpg`; cache[g.dataset.key] = i; });
+  function pick(gel, focus) {
+    gels.forEach(g => { const on = g === gel; g.setAttribute('aria-checked', on); g.tabIndex = on ? 0 : -1; });
+    const name = gel.querySelector('.name').textContent.trim();
+    photo.classList.add('swap');
+    setTimeout(() => {
+      photo.src = `img/dynamic/${gel.dataset.key}.jpg`;
+      photo.alt = `Demo scene, a mountain lake at dusk, developed by Dynamic with ${name} leading`;
+      photo.classList.remove('swap');
+    }, 140);
+    readout.textContent = `LIVE · ${gel.dataset.read} · CONTRAST +46%`;
+    if (focus) gel.focus();
+  }
+  gels.forEach((g, i) => {
+    g.tabIndex = g.getAttribute('aria-checked') === 'true' ? 0 : -1;
+    g.addEventListener('click', () => pick(g));
+    g.addEventListener('keydown', e => {
+      const d = { ArrowDown: 1, ArrowRight: 1, ArrowUp: -1, ArrowLeft: -1 }[e.key];
+      if (d) { e.preventDefault(); pick(gels[(i + d + gels.length) % gels.length], true); }
+    });
+  });
+  const ba = document.querySelector('.ba');
+  ba.querySelector('input').addEventListener('input', e => ba.style.setProperty('--split', e.target.value));
+})();
+</script>
 </body>
 </html>

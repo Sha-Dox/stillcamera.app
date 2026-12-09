@@ -1,0 +1,441 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-09T15:12:37.206345+00:00",
+  "title": "Design System: Still",
+  "extensions": {
+    "colorMeta": {
+      "lit": {
+        "role": "neutral",
+        "displayName": "Lit White",
+        "canonical": "oklch(99.0% 0.002 197)",
+        "tonalRamp": [
+          "oklch(15% 0.000 197)",
+          "oklch(26% 0.001 197)",
+          "oklch(37% 0.002 197)",
+          "oklch(48% 0.002 197)",
+          "oklch(59% 0.002 197)",
+          "oklch(70% 0.002 197)",
+          "oklch(82% 0.002 197)",
+          "oklch(95% 0.000 197)"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Mat Paper",
+        "canonical": "oklch(95.3% 0.003 146)",
+        "tonalRamp": [
+          "oklch(15% 0.001 146)",
+          "oklch(26% 0.002 146)",
+          "oklch(37% 0.003 146)",
+          "oklch(48% 0.003 146)",
+          "oklch(59% 0.003 146)",
+          "oklch(70% 0.003 146)",
+          "oklch(82% 0.002 146)",
+          "oklch(95% 0.001 146)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Print Ink",
+        "canonical": "oklch(19.8% 0.004 229)",
+        "tonalRamp": [
+          "oklch(15% 0.001 229)",
+          "oklch(26% 0.002 229)",
+          "oklch(37% 0.004 229)",
+          "oklch(48% 0.004 229)",
+          "oklch(59% 0.004 229)",
+          "oklch(70% 0.004 229)",
+          "oklch(82% 0.003 229)",
+          "oklch(95% 0.001 229)"
+        ]
+      },
+      "ink-2": {
+        "role": "neutral",
+        "displayName": "Grey Ink",
+        "canonical": "oklch(41.3% 0.009 242)",
+        "tonalRamp": [
+          "oklch(15% 0.002 242)",
+          "oklch(26% 0.006 242)",
+          "oklch(37% 0.009 242)",
+          "oklch(48% 0.009 242)",
+          "oklch(59% 0.009 242)",
+          "oklch(70% 0.009 242)",
+          "oklch(82% 0.007 242)",
+          "oklch(95% 0.002 242)"
+        ]
+      },
+      "rule": {
+        "role": "neutral",
+        "displayName": "Hairline Grey",
+        "canonical": "oklch(91.0% 0.006 223)",
+        "tonalRamp": [
+          "oklch(15% 0.001 223)",
+          "oklch(26% 0.004 223)",
+          "oklch(37% 0.006 223)",
+          "oklch(48% 0.006 223)",
+          "oklch(59% 0.006 223)",
+          "oklch(70% 0.006 223)",
+          "oklch(82% 0.004 223)",
+          "oklch(95% 0.001 223)"
+        ]
+      },
+      "cover": {
+        "role": "neutral",
+        "displayName": "Cover Black",
+        "canonical": "oklch(21.2% 0.004 229)",
+        "tonalRamp": [
+          "oklch(15% 0.001 229)",
+          "oklch(26% 0.002 229)",
+          "oklch(37% 0.004 229)",
+          "oklch(48% 0.004 229)",
+          "oklch(59% 0.004 229)",
+          "oklch(70% 0.004 229)",
+          "oklch(82% 0.003 229)",
+          "oklch(95% 0.001 229)"
+        ]
+      },
+      "cover-text": {
+        "role": "neutral",
+        "displayName": "Cover White",
+        "canonical": "oklch(97.2% 0.002 197)",
+        "tonalRamp": [
+          "oklch(15% 0.000 197)",
+          "oklch(26% 0.001 197)",
+          "oklch(37% 0.002 197)",
+          "oklch(48% 0.002 197)",
+          "oklch(59% 0.002 197)",
+          "oklch(70% 0.002 197)",
+          "oklch(82% 0.002 197)",
+          "oklch(95% 0.000 197)"
+        ]
+      },
+      "cover-muted": {
+        "role": "neutral",
+        "displayName": "Cover Grey",
+        "canonical": "oklch(85.7% 0.006 223)",
+        "tonalRamp": [
+          "oklch(15% 0.001 223)",
+          "oklch(26% 0.004 223)",
+          "oklch(37% 0.006 223)",
+          "oklch(48% 0.006 223)",
+          "oklch(59% 0.006 223)",
+          "oklch(70% 0.006 223)",
+          "oklch(82% 0.004 223)",
+          "oklch(95% 0.001 223)"
+        ]
+      },
+      "rivet": {
+        "role": "neutral",
+        "displayName": "Rivet Gunmetal",
+        "canonical": "oklch(29.8% 0.008 240)",
+        "tonalRamp": [
+          "oklch(15% 0.002 240)",
+          "oklch(26% 0.005 240)",
+          "oklch(37% 0.008 240)",
+          "oklch(48% 0.008 240)",
+          "oklch(59% 0.008 240)",
+          "oklch(70% 0.008 240)",
+          "oklch(82% 0.006 240)",
+          "oklch(95% 0.002 240)"
+        ]
+      },
+      "gel-warm": {
+        "role": "primary",
+        "displayName": "Warm Amber Gel",
+        "canonical": "oklch(81.1% 0.153 82)",
+        "tonalRamp": [
+          "oklch(15% 0.031 82)",
+          "oklch(26% 0.098 82)",
+          "oklch(37% 0.153 82)",
+          "oklch(48% 0.153 82)",
+          "oklch(59% 0.153 82)",
+          "oklch(70% 0.153 82)",
+          "oklch(82% 0.110 82)",
+          "oklch(95% 0.031 82)"
+        ]
+      },
+      "gel-sunset": {
+        "role": "secondary",
+        "displayName": "Sunset Orange",
+        "canonical": "oklch(70.2% 0.168 50)",
+        "tonalRamp": [
+          "oklch(15% 0.034 50)",
+          "oklch(26% 0.107 50)",
+          "oklch(37% 0.168 50)",
+          "oklch(48% 0.168 50)",
+          "oklch(59% 0.168 50)",
+          "oklch(70% 0.168 50)",
+          "oklch(82% 0.121 50)",
+          "oklch(95% 0.034 50)"
+        ]
+      },
+      "gel-rose": {
+        "role": "secondary",
+        "displayName": "Rose Pink",
+        "canonical": "oklch(66.4% 0.167 9)",
+        "tonalRamp": [
+          "oklch(15% 0.033 9)",
+          "oklch(26% 0.107 9)",
+          "oklch(37% 0.167 9)",
+          "oklch(48% 0.167 9)",
+          "oklch(59% 0.167 9)",
+          "oklch(70% 0.167 9)",
+          "oklch(82% 0.120 9)",
+          "oklch(95% 0.033 9)"
+        ]
+      },
+      "gel-night": {
+        "role": "secondary",
+        "displayName": "Night Violet",
+        "canonical": "oklch(52.2% 0.172 292)",
+        "tonalRamp": [
+          "oklch(15% 0.034 292)",
+          "oklch(26% 0.110 292)",
+          "oklch(37% 0.172 292)",
+          "oklch(48% 0.172 292)",
+          "oklch(59% 0.172 292)",
+          "oklch(70% 0.172 292)",
+          "oklch(82% 0.124 292)",
+          "oklch(95% 0.034 292)"
+        ]
+      },
+      "gel-cold": {
+        "role": "secondary",
+        "displayName": "Cold Blue",
+        "canonical": "oklch(57.7% 0.159 260)",
+        "tonalRamp": [
+          "oklch(15% 0.032 260)",
+          "oklch(26% 0.102 260)",
+          "oklch(37% 0.159 260)",
+          "oklch(48% 0.159 260)",
+          "oklch(59% 0.159 260)",
+          "oklch(70% 0.159 260)",
+          "oklch(82% 0.115 260)",
+          "oklch(95% 0.032 260)"
+        ]
+      },
+      "gel-teal": {
+        "role": "secondary",
+        "displayName": "Teal",
+        "canonical": "oklch(60.8% 0.103 188)",
+        "tonalRamp": [
+          "oklch(15% 0.021 188)",
+          "oklch(26% 0.066 188)",
+          "oklch(37% 0.103 188)",
+          "oklch(48% 0.103 188)",
+          "oklch(59% 0.103 188)",
+          "oklch(70% 0.103 188)",
+          "oklch(82% 0.074 188)",
+          "oklch(95% 0.021 188)"
+        ]
+      },
+      "gel-green": {
+        "role": "secondary",
+        "displayName": "Leaf Green",
+        "canonical": "oklch(64.5% 0.162 139)",
+        "tonalRamp": [
+          "oklch(15% 0.032 139)",
+          "oklch(26% 0.104 139)",
+          "oklch(37% 0.162 139)",
+          "oklch(48% 0.162 139)",
+          "oklch(59% 0.162 139)",
+          "oklch(70% 0.162 139)",
+          "oklch(82% 0.117 139)",
+          "oklch(95% 0.032 139)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "The cover headline, one per page."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section heads on the light ground."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Spec terms, launch button, gel names."
+      },
+      "tab-number": {
+        "displayName": "Tab Number",
+        "purpose": "Gel hue in degrees, tabular."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Reading copy, about 30–36em."
+      },
+      "body-small": {
+        "displayName": "Body Small",
+        "purpose": "Notes under photographs."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Uppercase chips on the before/after."
+      },
+      "readout": {
+        "displayName": "Readout",
+        "purpose": "Live engine readout under the photo."
+      }
+    },
+    "shadows": [
+      {
+        "name": "lift",
+        "value": "0 1px 0 rgba(20,30,36,.08), 0 22px 44px -26px rgba(20,30,36,.45)",
+        "purpose": "Photo mats and the before/after frame only."
+      },
+      {
+        "name": "selected-tab",
+        "value": "0 0 0 2px #141617, 0 10px 18px -10px rgba(10,16,20,.6)",
+        "purpose": "The chosen gel's tab."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease",
+        "value": "cubic-bezier(.16, 1, .3, 1)",
+        "purpose": "Gel slide-out, fan opening, launch press."
+      },
+      {
+        "name": "gel-slide",
+        "value": "transform .5s var(--ease)",
+        "purpose": "A gel sliding out of the fan on hover or selection."
+      },
+      {
+        "name": "fan-open",
+        "value": "fan .8s var(--ease) both, delay i*35ms+100ms",
+        "purpose": "The book fans open once on load; only under prefers-reduced-motion: no-preference."
+      },
+      {
+        "name": "re-develop",
+        "value": "opacity .14s ease-out",
+        "purpose": "Photo cross-fade when a gel is chosen."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "stack",
+        "value": "880px"
+      }
+    ],
+    "boundary": "privacy.html and support.html use the separate plain style.css and are outside this system."
+  },
+  "components": [
+    {
+      "name": "Launch Button",
+      "kind": "button",
+      "refersTo": "launch-button",
+      "description": "The only call to action; lit white on a cover-black strip, warms to the Warm gel on hover.",
+      "html": "<div class=\"ds-strip-wrap\"><a class=\"ds-launch\" href=\"#\">Tell me when it launches</a></div>",
+      "css": ":host{--lit:#fafcfc;--paper:#eef0ee;--ink:#141617;--ink-2:#474c50;--rule:#dde2e4;--cover:#17191a;--narrow:'Archivo Narrow','Arial Narrow',sans-serif;--sans:Archivo,-apple-system,sans-serif;--mono:ui-monospace,'SF Mono',Menlo,monospace;--ease:cubic-bezier(.16,1,.3,1);--lift:0 1px 0 rgba(20,30,36,.08),0 22px 44px -26px rgba(20,30,36,.45);} .ds-strip-wrap{background:#17191a;padding:24px 28px;} .ds-launch{display:inline-block;background:var(--lit);color:var(--ink);text-decoration:none;font:700 19px/1 var(--narrow);letter-spacing:.01em;padding:17px 24px;border-radius:1px;transition:background-color .2s,transform .2s var(--ease);} .ds-launch:hover{background:#f2b632;} .ds-launch:active{transform:translateY(1px);} .ds-launch:focus-visible{outline:2px solid #f4f6f6;outline-offset:3px;}"
+    },
+    {
+      "name": "Cover Strip",
+      "kind": "card",
+      "refersTo": "cover-strip",
+      "description": "The swatchbook's black cover: display headline and supporting line, rivet at the binding edge.",
+      "html": "<div class=\"ds-cover\"><svg class=\"ds-rivet\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"11\" fill=\"#2a2e31\"/><circle cx=\"12\" cy=\"12\" r=\"7.5\" fill=\"none\" stroke=\"#6d7479\" stroke-width=\"1.5\"/><circle cx=\"12\" cy=\"12\" r=\"3\" fill=\"#f9fbfb\"/></svg><h1>Pick a colour.<br>Still builds the look around it.</h1><p>Dynamic develops the scene live, around the colour you lead with.</p></div>",
+      "css": ":host{--lit:#fafcfc;--paper:#eef0ee;--ink:#141617;--ink-2:#474c50;--rule:#dde2e4;--cover:#17191a;--narrow:'Archivo Narrow','Arial Narrow',sans-serif;--sans:Archivo,-apple-system,sans-serif;--mono:ui-monospace,'SF Mono',Menlo,monospace;--ease:cubic-bezier(.16,1,.3,1);--lift:0 1px 0 rgba(20,30,36,.08),0 22px 44px -26px rgba(20,30,36,.45);} .ds-cover{position:relative;background:var(--cover);color:#f4f6f6;padding:24px 28px 24px 56px;max-width:560px;} .ds-cover h1{margin:0;font:700 44px/1 var(--narrow);letter-spacing:-.01em;} .ds-cover p{margin:12px 0 0;color:#ccd1d3;font:400 15.5px/1.55 var(--sans);} .ds-rivet{position:absolute;left:18px;top:28px;width:22px;height:22px;}"
+    },
+    {
+      "name": "Gel Fan",
+      "kind": "custom",
+      "refersTo": "gel-strip",
+      "description": "Signature control: translucent square-cut gels riveted to one pivot; the selected gel goes opaque and slides out.",
+      "html": "<div class=\"ds-fan\" role=\"radiogroup\" aria-label=\"Lead colour\"><button class=\"ds-gel\" role=\"radio\" aria-checked=\"true\" style=\"--g:#f2b632;--i:0\"><span class=\"ds-tab\"><b>85</b><span>Warm</span><small>hue · lift +1.5</small></span></button><button class=\"ds-gel\" role=\"radio\" aria-checked=\"false\" style=\"--g:#ef7a2c;--i:1\"><span class=\"ds-tab\"><b>62</b><span>Sunset</span><small>hue · lift 0</small></span></button><button class=\"ds-gel\" role=\"radio\" aria-checked=\"false\" style=\"--g:#e5607e;--i:2\"><span class=\"ds-tab\"><b>355</b><span>Rose</span><small>hue · lift +1</small></span></button><button class=\"ds-gel\" role=\"radio\" aria-checked=\"false\" style=\"--g:#6f4fc2;--i:3\"><span class=\"ds-tab\"><b>305</b><span>Night</span><small>hue · lift −4</small></span></button><button class=\"ds-gel\" role=\"radio\" aria-checked=\"false\" style=\"--g:#3d76d6;--i:4\"><span class=\"ds-tab\"><b>275</b><span>Cold</span><small>hue · lift 0</small></span></button><button class=\"ds-gel\" role=\"radio\" aria-checked=\"false\" style=\"--g:#12968e;--i:5\"><span class=\"ds-tab\"><b>205</b><span>Teal</span><small>hue · lift 0</small></span></button><button class=\"ds-gel\" role=\"radio\" aria-checked=\"false\" style=\"--g:#55a43a;--i:6\"><span class=\"ds-tab\"><b>140</b><span>Green</span><small>hue · lift +0.5</small></span></button><svg class=\"ds-rivet\" viewBox=\"0 0 24 24\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"11\" fill=\"#2a2e31\"/><circle cx=\"12\" cy=\"12\" r=\"7.5\" fill=\"none\" stroke=\"#6d7479\" stroke-width=\"1.5\"/><circle cx=\"12\" cy=\"12\" r=\"3\" fill=\"#f9fbfb\"/></svg></div>",
+      "css": ":host{--lit:#fafcfc;--paper:#eef0ee;--ink:#141617;--ink-2:#474c50;--rule:#dde2e4;--cover:#17191a;--narrow:'Archivo Narrow','Arial Narrow',sans-serif;--sans:Archivo,-apple-system,sans-serif;--mono:ui-monospace,'SF Mono',Menlo,monospace;--ease:cubic-bezier(.16,1,.3,1);--lift:0 1px 0 rgba(20,30,36,.08),0 22px 44px -26px rgba(20,30,36,.45);} .ds-fan{position:relative;height:360px;width:520px;background:var(--lit);} .ds-gel{--a:calc((var(--i) - 3) * 6deg);position:absolute;left:0;top:calc(50% - 22px);width:calc(100% - 64px);height:44px;padding:0;border:0;border-radius:0;cursor:pointer;display:flex;justify-content:flex-end;background:color-mix(in srgb,var(--g) 74%,transparent);mix-blend-mode:multiply;transform-origin:28px 22px;transform:rotate(var(--a));transition:transform .5s var(--ease),background-color .2s;} .ds-gel:hover{transform:rotate(var(--a)) translateX(12px);} .ds-gel[aria-checked=true]{background:var(--g);mix-blend-mode:normal;transform:rotate(var(--a)) translateX(60px);z-index:2;} .ds-gel[aria-checked=true] .ds-tab{box-shadow:0 0 0 2px var(--ink),0 10px 18px -10px rgba(10,16,20,.6);} .ds-gel:focus-visible{outline:2px solid var(--ink);outline-offset:4px;} .ds-tab{display:grid;grid-template-columns:auto 1fr;column-gap:12px;align-content:center;text-align:left;width:42%;min-width:170px;margin:5px;padding:3px 12px;background:var(--lit);color:var(--ink);border-radius:1px;font:700 16px/1.05 var(--narrow);} .ds-tab b{grid-row:span 2;align-self:center;font:700 22px/1 var(--narrow);font-variant-numeric:tabular-nums;} .ds-tab b::after{content:'°';font-weight:400;} .ds-tab small{font:400 11.5px/1.2 var(--sans);color:var(--ink-2);} .ds-fan .ds-rivet{position:absolute;left:17px;top:calc(50% - 11px);width:22px;height:22px;z-index:3;}"
+    },
+    {
+      "name": "Matted Photo",
+      "kind": "card",
+      "refersTo": "mat",
+      "description": "A photograph lying on the light table: paper mat, lift shadow, four hairline crop marks, readout caption.",
+      "html": "<figure class=\"ds-slide\"><div class=\"ds-mat\"><div class=\"ds-photo\"></div><span class=\"ds-crop tl\"></span><span class=\"ds-crop tr\"></span><span class=\"ds-crop bl\"></span><span class=\"ds-crop br\"></span></div><figcaption><span class=\"ds-readout\">LIVE · WARM +39% · TINT 4</span><span class=\"ds-note\">The app’s demo scene, developed by Still’s own Dynamic engine.</span></figcaption></figure>",
+      "css": ":host{--lit:#fafcfc;--paper:#eef0ee;--ink:#141617;--ink-2:#474c50;--rule:#dde2e4;--cover:#17191a;--narrow:'Archivo Narrow','Arial Narrow',sans-serif;--sans:Archivo,-apple-system,sans-serif;--mono:ui-monospace,'SF Mono',Menlo,monospace;--ease:cubic-bezier(.16,1,.3,1);--lift:0 1px 0 rgba(20,30,36,.08),0 22px 44px -26px rgba(20,30,36,.45);} .ds-slide{margin:20px;width:240px;} .ds-mat{position:relative;background:var(--paper);padding:14px;box-shadow:var(--lift);} .ds-photo{aspect-ratio:3/4;background:linear-gradient(#2d5f70,#f2c46a 55%,#3a7a72 56%,#173f3c);} .ds-crop{position:absolute;width:18px;height:18px;border:0 solid var(--ink);} .ds-crop.tl{top:-10px;left:-10px;border-top-width:1px;border-left-width:1px;} .ds-crop.tr{top:-10px;right:-10px;border-top-width:1px;border-right-width:1px;} .ds-crop.bl{bottom:-10px;left:-10px;border-bottom-width:1px;border-left-width:1px;} .ds-crop.br{bottom:-10px;right:-10px;border-bottom-width:1px;border-right-width:1px;} figcaption{margin-top:22px;display:grid;gap:6px;} .ds-readout{font:500 12px/1.4 var(--mono);letter-spacing:.05em;font-variant-numeric:tabular-nums;color:var(--ink);} .ds-note{font:400 13px/1.4 var(--sans);color:var(--ink-2);}"
+    },
+    {
+      "name": "Image Label",
+      "kind": "chip",
+      "refersTo": "image-label",
+      "description": "Uppercase Narrow chip naming each half of the before/after.",
+      "html": "<span class=\"ds-label\">Original</span> <span class=\"ds-label\">Night</span>",
+      "css": ":host{--lit:#fafcfc;--paper:#eef0ee;--ink:#141617;--ink-2:#474c50;--rule:#dde2e4;--cover:#17191a;--narrow:'Archivo Narrow','Arial Narrow',sans-serif;--sans:Archivo,-apple-system,sans-serif;--mono:ui-monospace,'SF Mono',Menlo,monospace;--ease:cubic-bezier(.16,1,.3,1);--lift:0 1px 0 rgba(20,30,36,.08),0 22px 44px -26px rgba(20,30,36,.45);} .ds-label{display:inline-block;font:700 13px/1 var(--narrow);letter-spacing:.04em;text-transform:uppercase;background:var(--lit);color:var(--ink);padding:6px 8px;box-shadow:0 0 0 1px var(--rule);}"
+    },
+    {
+      "name": "Spec Row",
+      "kind": "custom",
+      "refersTo": "spec-row",
+      "description": "Hairline-ruled spec-sheet row: Narrow Bold term, grey-ink definition.",
+      "html": "<dl class=\"ds-sheet\"><div><dt>Exposure</dt><dd>Shutter or ISO priority, or fully manual. Tap to focus, meter somewhere else, lock AE/AF.</dd></div><div><dt>RAW</dt><dd>RAW, ProRAW and Smart RAW, kept alongside the look.</dd></div></dl>",
+      "css": ":host{--lit:#fafcfc;--paper:#eef0ee;--ink:#141617;--ink-2:#474c50;--rule:#dde2e4;--cover:#17191a;--narrow:'Archivo Narrow','Arial Narrow',sans-serif;--sans:Archivo,-apple-system,sans-serif;--mono:ui-monospace,'SF Mono',Menlo,monospace;--ease:cubic-bezier(.16,1,.3,1);--lift:0 1px 0 rgba(20,30,36,.08),0 22px 44px -26px rgba(20,30,36,.45);} .ds-sheet{margin:0;max-width:620px;background:var(--lit);} .ds-sheet div{display:grid;grid-template-columns:9.5em 1fr;gap:16px;padding:18px 0;border-top:1px solid var(--rule);} .ds-sheet dt{font:700 19px/1.3 var(--narrow);color:var(--ink);} .ds-sheet dd{margin:0;color:var(--ink-2);font:400 17px/1.55 var(--sans);}"
+    },
+    {
+      "name": "Top Edge",
+      "kind": "nav",
+      "refersTo": "",
+      "description": "Hairline-ruled header: wordmark, grey note, plain underlined link pushed right.",
+      "html": "<header class=\"ds-edge\"><a class=\"ds-mark\" href=\"#\"><span class=\"ds-icon\"></span>Still</a><span class=\"ds-edge-note\">Camera for iPhone · coming soon</span><a class=\"ds-edge-link\" href=\"#\">Support</a></header>",
+      "css": ":host{--lit:#fafcfc;--paper:#eef0ee;--ink:#141617;--ink-2:#474c50;--rule:#dde2e4;--cover:#17191a;--narrow:'Archivo Narrow','Arial Narrow',sans-serif;--sans:Archivo,-apple-system,sans-serif;--mono:ui-monospace,'SF Mono',Menlo,monospace;--ease:cubic-bezier(.16,1,.3,1);--lift:0 1px 0 rgba(20,30,36,.08),0 22px 44px -26px rgba(20,30,36,.45);} .ds-edge{display:flex;align-items:center;gap:20px;padding:18px 24px;border-bottom:1px solid var(--rule);background:var(--lit);font:400 14px/1.55 var(--sans);color:var(--ink);} .ds-mark{display:inline-flex;align-items:center;gap:10px;font:700 20px/1 var(--narrow);text-decoration:none;color:inherit;} .ds-icon{width:26px;height:26px;border-radius:6px;background:radial-gradient(#c98a2a 30%,#141617 32%);} .ds-edge-note{color:var(--ink-2);} .ds-edge-link{margin-left:auto;color:inherit;text-underline-offset:.2em;text-decoration-thickness:1px;} .ds-edge a:focus-visible{outline:2px solid var(--ink);outline-offset:3px;}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Gel Swatchbook on the Lightbox",
+    "overview": "The page is a light table. A lit, near-white ground carries ink-black print, paper mats that hold photographs like slides, crop marks and hairline rules, and one object that brings all the colour: a lighting-gel sample book fanned open from a single rivet. Colour is never decoration. It is the product's control (the lead colour Dynamic builds a look around), so it appears only as saturated translucent gels, and the photograph beside them is what answers.\n\nDensity is calm and print-like: big narrow headlines, generous section air, data set like a spec sheet (number, name, value). Black cover strips are the book's covers and carry the most important words and the launch action. Motion is physical and sparing: the book fans open once on load, a chosen gel slides out of the fan, the photo cross-fades as it re-develops.\n\nConfirmed rejections: grain, sprocket holes, light leaks and other film props; glow; the dark device-mockup hero with a feature-card grid. This world is light-only by design.",
+    "keyCharacteristics": [
+      "Lit white ground, ink print, and seven gels as the only chroma.",
+      "Archivo Narrow Bold for everything printed on a tab, cover or label; Archivo for reading.",
+      "Square-cut strips riveted to one pivot; translucent gels multiply where they overlap.",
+      "Photographs sit in paper mats with hairline crop marks, lifted by one soft shadow.",
+      "Numbers are tabular data (hue degrees, lift, live readout), never ornament."
+    ],
+    "rules": [
+      {
+        "name": "The Gel-Only Colour Rule",
+        "body": "The seven gels are the only chroma on the page. Neutrals carry everything else; any accent state (hover, selection) borrows a gel rather than introducing a new hue.",
+        "section": "colors"
+      },
+      {
+        "name": "The Lit Ground Rule",
+        "body": "The page ground is the brightest surface. Mats and paper lie a step darker on it; black appears only as cover strips and print.",
+        "section": "colors"
+      },
+      {
+        "name": "The Narrow Print Rule",
+        "body": "Anything printed onto the book (covers, tabs, labels, buttons, spec terms) is Archivo Narrow Bold. Reading copy is Archivo Regular. Nothing else.",
+        "section": "typography"
+      },
+      {
+        "name": "The Tabular Data Rule",
+        "body": "Numbers are data: tabular figures, real engine values only, set as a number–name–data triple on each tab.",
+        "section": "typography"
+      },
+      {
+        "name": "The One Lift Rule",
+        "body": "Only things lying on the light table get the lift shadow. Strips, tabs and text stay flat.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Multiply Overlap Rule",
+        "body": "Gels at rest are translucent and multiply where they overlap; selection makes a gel opaque, normal-blended and forward.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do keep the ground lit white (lit) and let gels be the only colour; borrow Warm for accent states.",
+      "Do set printed elements in Archivo Narrow Bold and reading copy in Archivo Regular, self-hosted.",
+      "Do put every photograph in a paper mat with four hairline crop marks and the lift shadow.",
+      "Do show real engine numbers in tabular figures (hue degrees, lift, live readout).",
+      "Do cut strips square and pin them with the rivet; keep corners at 0 or 1px.",
+      "Do honour reduced motion: the fan-open animation runs only under `prefers-reduced-motion: no-preference`."
+    ],
+    "donts": [
+      "Don't add grain, sprocket holes, light leaks or other film props.",
+      "Don't add glow effects or extra shadow styles; there is one lift and one selected-tab ring.",
+      "Don't build a dark device-mockup hero or a row of feature cards.",
+      "Don't introduce hues beyond the seven gels, or use gels as background washes outside the swatchbook and its accent states.",
+      "Don't round strips, mats or buttons beyond the 1px hairline corner (the app icon is the one exception).",
+      "Don't load fonts or scripts from other hosts."
+    ]
+  }
+}
