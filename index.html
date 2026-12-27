@@ -6,6 +6,8 @@
 <title>Still: pick a colour, get the look</title>
 <meta name="description" content="Still is an iPhone camera that builds a film look live around a colour you choose, and keeps every original. Coming soon.">
 <meta name="theme-color" content="#fafcfc">
+<link rel="canonical" href="https://stillcamera.app/">
+<meta property="og:type" content="website">
 <meta property="og:title" content="Still: pick a colour, get the look">
 <meta property="og:description" content="An iPhone camera that builds the look live around a colour you choose. Coming soon.">
 <meta property="og:image" content="https://stillcamera.app/img/og.jpg">
@@ -18,7 +20,7 @@
 </head>
 <body>
 <header class="edge">
-  <a class="mark" href="./" aria-label="Still, home"><img src="img/icon.png" alt="" width="26" height="26">Still</a>
+  <a class="mark" href="./" aria-label="Still, home"><img src="img/icon-78.webp" alt="" width="26" height="26">Still</a>
   <span class="edge-note">Camera for iPhone · coming soon</span>
   <a class="edge-link" href="support.html">Support</a>
 </header>
@@ -27,7 +29,7 @@
   <section class="table" aria-labelledby="title">
     <figure class="slide">
       <div class="mat">
-        <img id="photo" src="img/dynamic/warm.jpg" alt="Demo scene, a mountain lake at dusk, developed by Dynamic with Warm leading" width="720" height="960">
+        <img id="photo" src="img/dynamic/warm.webp" alt="Demo scene, a mountain lake at dusk, developed by Dynamic with Warm leading" width="720" height="960" fetchpriority="high">
         <span class="crop tl" aria-hidden="true"></span><span class="crop tr" aria-hidden="true"></span><span class="crop bl" aria-hidden="true"></span><span class="crop br" aria-hidden="true"></span>
       </div>
       <figcaption>
@@ -67,8 +69,8 @@
       <p>Every photo keeps the frame exactly as the sensor saw it. Change the colour, the look or the crop later in Photo Lab and save a new copy. Drag to see both.</p>
     </div>
     <div class="ba" style="--split:50">
-      <img src="img/dynamic/original.jpg" alt="The demo scene as captured, before any look" width="720" height="960" loading="lazy">
-      <img class="after" src="img/dynamic/night.jpg" alt="The same frame developed with Night leading" width="720" height="960" loading="lazy">
+      <img src="img/dynamic/original.webp" alt="The demo scene as captured, before any look" width="720" height="960" loading="lazy">
+      <img class="after" src="img/dynamic/night.webp" alt="The same frame developed with Night leading" width="720" height="960" loading="lazy">
       <span class="ba-label l">Original</span><span class="ba-label r">Night</span>
       <span class="grip" aria-hidden="true"><svg viewBox="0 0 32 32"><circle cx="16" cy="16" r="15" fill="#fafcfc"/><path d="M13 11l-5 5 5 5M19 11l5 5-5 5" fill="none" stroke="#141617" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
       <input type="range" min="0" max="100" value="50" aria-label="Compare the original with the Night look">
@@ -97,8 +99,8 @@
       <a class="launch" href="mailto:support@stillcamera.app?subject=Tell%20me%20when%20Still%20launches&amp;body=Send%20me%20a%20note%20when%20Still%20is%20on%20the%20App%20Store.">Tell me when it launches</a>
     </div>
     <div class="slides">
-      <figure><div class="mat small"><img src="img/01-camera.jpg" alt="Still's viewfinder with exposure readout and thirds grid" width="660" height="1434" loading="lazy"><span class="crop tl" aria-hidden="true"></span><span class="crop tr" aria-hidden="true"></span><span class="crop bl" aria-hidden="true"></span><span class="crop br" aria-hidden="true"></span></div><figcaption>The viewfinder</figcaption></figure>
-      <figure><div class="mat small"><img src="img/05-digicam.jpg" alt="Digicam mode with the orange date stamp" width="660" height="1434" loading="lazy"><span class="crop tl" aria-hidden="true"></span><span class="crop tr" aria-hidden="true"></span><span class="crop bl" aria-hidden="true"></span><span class="crop br" aria-hidden="true"></span></div><figcaption>Digicam mode</figcaption></figure>
+      <figure><div class="mat small"><img decoding="async" src="img/01-camera.webp" alt="Still's viewfinder with exposure readout and thirds grid" width="660" height="1434" loading="lazy"><span class="crop tl" aria-hidden="true"></span><span class="crop tr" aria-hidden="true"></span><span class="crop bl" aria-hidden="true"></span><span class="crop br" aria-hidden="true"></span></div><figcaption>The viewfinder</figcaption></figure>
+      <figure><div class="mat small"><img decoding="async" src="img/05-digicam.webp" alt="Digicam mode with the orange date stamp" width="660" height="1434" loading="lazy"><span class="crop tl" aria-hidden="true"></span><span class="crop tr" aria-hidden="true"></span><span class="crop bl" aria-hidden="true"></span><span class="crop br" aria-hidden="true"></span></div><figcaption>Digicam mode</figcaption></figure>
     </div>
   </section>
 </main>
@@ -113,13 +115,15 @@
   const photo = document.getElementById('photo'), readout = document.getElementById('readout');
   const gels = [...document.querySelectorAll('.gel')];
   const cache = {};
-  gels.forEach(g => { const i = new Image(); i.src = `img/dynamic/${g.dataset.key}.jpg`; cache[g.dataset.key] = i; });
+  // The other colours load once the page itself is done, so they never slow the first view down.
+  const preload = () => gels.forEach(g => { const i = new Image(); i.src = `img/dynamic/${g.dataset.key}.webp`; cache[g.dataset.key] = i; });
+  addEventListener('load', () => (window.requestIdleCallback || setTimeout)(preload));
   function pick(gel, focus) {
     gels.forEach(g => { const on = g === gel; g.setAttribute('aria-checked', on); g.tabIndex = on ? 0 : -1; });
     const name = gel.querySelector('.name').textContent.trim();
     photo.classList.add('swap');
     setTimeout(() => {
-      photo.src = `img/dynamic/${gel.dataset.key}.jpg`;
+      photo.src = `img/dynamic/${gel.dataset.key}.webp`;
       photo.alt = `Demo scene, a mountain lake at dusk, developed by Dynamic with ${name} leading`;
       photo.classList.remove('swap');
     }, 140);
