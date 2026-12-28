@@ -4,83 +4,82 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Still: pick a colour, get the look</title>
-<meta name="description" content="Still is an iPhone camera that builds a film look live around a colour you choose, and keeps every original. Coming soon.">
-<meta name="theme-color" content="#fafcfc">
+<meta name="description" content="Still is an iPhone camera that builds the look live around a colour you choose, and keeps every original. Coming soon.">
+<meta name="theme-color" content="#0c0f12">
 <link rel="canonical" href="https://stillcamera.app/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Still: pick a colour, get the look">
 <meta property="og:description" content="An iPhone camera that builds the look live around a colour you choose. Coming soon.">
-<meta property="og:image" content="https://stillcamera.app/img/og.jpg">
+<meta property="og:image" content="https://stillcamera.app/img/og.jpg?2">
 <meta property="og:url" content="https://stillcamera.app/">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="preload" href="assets/fonts/archivo-narrow-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="landing.css">
+<link rel="preload" href="assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="site.css">
 </head>
-<body>
-<header class="edge">
-  <a class="mark" href="./" aria-label="Still, home"><img src="img/icon-78.webp" alt="" width="26" height="26">Still</a>
-  <span class="edge-note">Camera for iPhone · coming soon</span>
-  <a class="edge-link" href="support.html">Support</a>
+<body class="home">
+<header class="top">
+  <a class="mark" href="./" aria-label="Still, home"><img src="img/icon-78.webp" alt="" width="30" height="30">Still</a>
+  <a href="support.html">Support</a>
 </header>
 
 <main>
-  <section class="table" aria-labelledby="title">
-    <figure class="slide">
-      <div class="mat">
-        <img id="photo" src="img/dynamic/warm.webp" alt="Demo scene, a mountain lake at dusk, developed by Dynamic with Warm leading" width="720" height="960" fetchpriority="high">
-        <span class="crop tl" aria-hidden="true"></span><span class="crop tr" aria-hidden="true"></span><span class="crop bl" aria-hidden="true"></span><span class="crop br" aria-hidden="true"></span>
+  <section class="hero" aria-labelledby="title">
+    <div class="scene" id="scene"><picture><source media="(max-aspect-ratio: 4/5)" srcset="img/scene/tall-original.webp" width="1080" height="1964"><img src="img/scene/wide-original.webp" alt="A snowy peak at sunrise, reflected in a still lake" width="2200" height="1375" fetchpriority="high"></picture></div>
+    <div class="hero-copy">
+      <h1 id="title">Pick a colour. Still builds the look around&nbsp;it.</h1>
+      <div class="pick">
+        <p class="now" id="now" aria-live="polite">Original</p>
+        <div class="dots" role="radiogroup" aria-label="Lead colour">
+        <button class="dot none" type="button" role="radio" aria-checked="true" aria-label="Original" data-key="original"></button>
+        <button class="dot" type="button" role="radio" aria-checked="false" aria-label="Warm" data-key="warm" style=--c:#bc994c></button>
+        <button class="dot" type="button" role="radio" aria-checked="false" aria-label="Sunset" data-key="sunset" style=--c:#cb8650></button>
+        <button class="dot" type="button" role="radio" aria-checked="false" aria-label="Rose" data-key="rose" style=--c:#e27aa3></button>
+        <button class="dot" type="button" role="radio" aria-checked="false" aria-label="Night" data-key="night" style=--c:#8c74c1></button>
+        <button class="dot" type="button" role="radio" aria-checked="false" aria-label="Cold" data-key="cold" style=--c:#5e98e5></button>
+        <button class="dot" type="button" role="radio" aria-checked="false" aria-label="Teal" data-key="teal" style=--c:#00aab6></button>
+        <button class="dot" type="button" role="radio" aria-checked="false" aria-label="Green" data-key="green" style=--c:#67a763></button>
+        </div>
       </div>
-      <figcaption>
-        <output id="readout" class="readout" for="book" aria-live="polite">LIVE · WARM +62% · CONTRAST +46%</output>
-        <span class="note">The app’s demo scene, developed by Still’s own Dynamic engine. Not a filter preview.</span>
-      </figcaption>
-    </figure>
-
-    <div class="book" id="book">
-      <div class="strip cover">
-        <h1 id="title">Pick a colour.<br>Still builds the look around&nbsp;it.</h1>
-        <p>Dynamic develops the scene live, several times a second, around the colour you lead with. You see it before you press the shutter.</p>
-        <p class="short">Developed live, before you press the shutter.</p>
-      </div>
-
-      <div class="fan" role="radiogroup" aria-label="Lead colour">
-        <button class="gel" role="radio" aria-checked="true"  data-key="warm"   data-read="WARM +62%"   style="--g:#f2b632; --i:0"><span class="tab"><b>85</b><span class="name">Warm</span><small>hue · lift +1.5</small></span></button>
-        <button class="gel" role="radio" aria-checked="false" data-key="sunset" data-read="SUNSET +51%" style="--g:#ef7a2c; --i:1"><span class="tab"><b>62</b><span class="name">Sunset</span><small>hue · lift 0</small></span></button>
-        <button class="gel" role="radio" aria-checked="false" data-key="rose"   data-read="ROSE +50%"   style="--g:#e5607e; --i:2"><span class="tab"><b>355</b><span class="name">Rose</span><small>hue · lift +1</small></span></button>
-        <button class="gel" role="radio" aria-checked="false" data-key="night"  data-read="NIGHT +50%"  style="--g:#6f4fc2; --i:3"><span class="tab"><b>305</b><span class="name">Night</span><small>hue · lift −4</small></span></button>
-        <button class="gel" role="radio" aria-checked="false" data-key="cold"   data-read="COLD +50%"   style="--g:#3d76d6; --i:4"><span class="tab"><b>275</b><span class="name">Cold</span><small>hue · lift 0</small></span></button>
-        <button class="gel" role="radio" aria-checked="false" data-key="teal"   data-read="TEAL +70%"   style="--g:#12968e; --i:5"><span class="tab"><b>205</b><span class="name">Teal</span><small>hue · lift 0</small></span></button>
-        <button class="gel" role="radio" aria-checked="false" data-key="green"  data-read="GREEN +56%"  style="--g:#55a43a; --i:6"><span class="tab"><b>140</b><span class="name">Green</span><small>hue · lift +0.5</small></span></button>
-        <svg class="rivet" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#2a2e31"/><circle cx="12" cy="12" r="7.5" fill="none" stroke="#6d7479" stroke-width="1.5"/><circle cx="12" cy="12" r="3" fill="#f9fbfb"/></svg>
-      </div>
-
-      <div class="strip back">
-        <a class="launch" href="mailto:support@stillcamera.app?subject=Tell%20me%20when%20Still%20launches&amp;body=Send%20me%20a%20note%20when%20Still%20is%20on%20the%20App%20Store.">Tell me when it launches</a>
-        <span>One email on launch day. No list, no tracking.</span>
-      </div>
+      <a class="launch" href="mailto:support@stillcamera.app?subject=Tell%20me%20when%20Still%20launches&amp;body=Send%20me%20a%20note%20when%20Still%20is%20on%20the%20App%20Store.">Tell me when it launches</a>
     </div>
+    <p class="note">Computer-rendered scene, developed by Still.</p>
   </section>
 
-  <section class="compare" aria-labelledby="orig">
-    <div class="compare-copy">
+  <section class="app" aria-labelledby="live">
+    <div class="lede">
+      <h2 id="live">You see it before you press the shutter.</h2>
+      <p>Dynamic reads the scene several times a second and leans it into the colour you pick. Skin stays natural. Swipe across the viewfinder to change the look, tap a dot to change the colour.</p>
+    </div>
+    <ul class="shots" tabindex="0" aria-label="App screenshots">
+      <li><img src="img/app/card-warm.webp" alt="Still's viewfinder with Dynamic leaning the scene into warm" width="720" height="1565" loading="lazy" decoding="async"></li>
+      <li><img src="img/app/card-rose.webp" alt="Still's viewfinder with Dynamic leaning the scene into rose" width="720" height="1565" loading="lazy" decoding="async"></li>
+      <li><img src="img/app/card-night.webp" alt="Still's viewfinder with Dynamic leaning the scene into night" width="720" height="1565" loading="lazy" decoding="async"></li>
+      <li><img src="img/app/card-teal.webp" alt="Still's viewfinder with Dynamic leaning the scene into teal" width="720" height="1565" loading="lazy" decoding="async"></li>
+    </ul>
+  </section>
+
+  <section class="keep" aria-labelledby="orig">
+    <div class="lede">
       <h2 id="orig">The original is never touched.</h2>
-      <p>Every photo keeps the frame exactly as the sensor saw it. Change the colour, the look or the crop later in Photo Lab and save a new copy. Drag to see both.</p>
+      <p>Every photo keeps the frame exactly as the sensor saw it. Change the colour, the look or the crop later, and save a new copy.</p>
     </div>
     <div class="ba" style="--split:50">
-      <img src="img/dynamic/original.webp" alt="The demo scene as captured, before any look" width="720" height="960" loading="lazy">
-      <img class="after" src="img/dynamic/night.webp" alt="The same frame developed with Night leading" width="720" height="960" loading="lazy">
-      <span class="ba-label l">Original</span><span class="ba-label r">Night</span>
-      <span class="grip" aria-hidden="true"><svg viewBox="0 0 32 32"><circle cx="16" cy="16" r="15" fill="#fafcfc"/><path d="M13 11l-5 5 5 5M19 11l5 5-5 5" fill="none" stroke="#141617" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-      <input type="range" min="0" max="100" value="50" aria-label="Compare the original with the Night look">
+      <picture><source media="(max-aspect-ratio: 4/5)" srcset="img/scene/skytall-original.webp" width="1080" height="1620"><img src="img/scene/sky-original.webp" alt="The scene as captured, before any look" width="2200" height="1375" loading="lazy"></picture>
+      <div class="after"><picture><source media="(max-aspect-ratio: 4/5)" srcset="img/scene/skytall-teal.webp" width="1080" height="1620"><img src="img/scene/sky-teal.webp" alt="The same frame with Dynamic leaning into Teal" width="2200" height="1375" loading="lazy"></picture></div>
+      <span class="tag l" aria-hidden="true">Original</span><span class="tag r" aria-hidden="true">Dynamic, Teal</span>
+      <span class="bar" aria-hidden="true"><svg viewBox="0 0 44 44"><circle cx="22" cy="22" r="22" fill="#f4f1ea"/><path d="M17.5 15.5 11 22l6.5 6.5M26.5 15.5 33 22l-6.5 6.5" fill="none" stroke="#0c0f12" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      <input type="range" min="0" max="100" value="50" aria-label="Compare the original with the Teal look">
     </div>
   </section>
 
-  <section class="sheet" aria-labelledby="spec">
-    <h2 id="spec">Everything else on the sheet.</h2>
-    <dl>
-      <div><dt>Looks</dt><dd>Film looks applied live in the viewfinder. Swipe the photo to change one, hold to compare, set how strong it is.</dd></div>
+  <section class="rest" aria-labelledby="spec">
+    <figure><img src="img/app/digicam.webp" alt="Digicam mode, with the orange date stamp" width="720" height="1565" loading="lazy" decoding="async"><figcaption>Digicam mode</figcaption></figure>
+    <div>
+      <h2 id="spec">A whole camera behind it.</h2>
+      <dl>
+      <div><dt>Looks</dt><dd>Film looks applied live. Swipe the photo to change one, hold to compare, set its strength.</dd></div>
       <div><dt>Exposure</dt><dd>Shutter or ISO priority, or fully manual. Tap to focus, meter somewhere else, lock AE/AF.</dd></div>
       <div><dt>Focus aids</dt><dd>Focus peaking, highlight zebras, a histogram and a horizon level.</dd></div>
       <div><dt>RAW</dt><dd>RAW, ProRAW and Smart RAW, kept alongside the look.</dd></div>
@@ -88,19 +87,17 @@
       <div><dt>Digicam</dt><dd>A 2004 compact: small-sensor colour, blown highlights and the orange date stamp.</dd></div>
       <div><dt>Map</dt><dd>Where you stood and which way you faced, with the light and weather at the time. Off until you turn it on.</dd></div>
       <div><dt>Privacy</dt><dd>No account, no ads, no analytics. Photos stay on your iPhone. <a href="privacy.html">Privacy policy</a></dd></div>
-    </dl>
+      </dl>
+    </div>
   </section>
 
-  <section class="close" aria-labelledby="last">
-    <div class="strip backcover">
-      <svg class="hole" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#2a2e31"/><circle cx="12" cy="12" r="7.5" fill="none" stroke="#6d7479" stroke-width="1.5"/><circle cx="12" cy="12" r="3" fill="#f9fbfb"/></svg>
+  <section class="end" aria-labelledby="last">
+    <img src="img/scene/dusk-rose.webp" alt="" width="2200" height="1238" loading="lazy">
+    <div>
       <h2 id="last">Be there the day it lands.</h2>
       <p>Still is free to download. Still Pro unlocks every look and tool, with a week to try it first.</p>
       <a class="launch" href="mailto:support@stillcamera.app?subject=Tell%20me%20when%20Still%20launches&amp;body=Send%20me%20a%20note%20when%20Still%20is%20on%20the%20App%20Store.">Tell me when it launches</a>
-    </div>
-    <div class="slides">
-      <figure><div class="mat small"><img decoding="async" src="img/01-camera.webp" alt="Still's viewfinder with exposure readout and thirds grid" width="660" height="1434" loading="lazy"><span class="crop tl" aria-hidden="true"></span><span class="crop tr" aria-hidden="true"></span><span class="crop bl" aria-hidden="true"></span><span class="crop br" aria-hidden="true"></span></div><figcaption>The viewfinder</figcaption></figure>
-      <figure><div class="mat small"><img decoding="async" src="img/05-digicam.webp" alt="Digicam mode with the orange date stamp" width="660" height="1434" loading="lazy"><span class="crop tl" aria-hidden="true"></span><span class="crop tr" aria-hidden="true"></span><span class="crop bl" aria-hidden="true"></span><span class="crop br" aria-hidden="true"></span></div><figcaption>Digicam mode</figcaption></figure>
+      <p class="small">One email on launch day. No list, no tracking.</p>
     </div>
   </section>
 </main>
@@ -112,31 +109,46 @@
 
 <script>
 (() => {
-  const photo = document.getElementById('photo'), readout = document.getElementById('readout');
-  const gels = [...document.querySelectorAll('.gel')];
+  const scene = document.getElementById('scene'), now = document.getElementById('now'), root = document.documentElement;
+  const dots = [...document.querySelectorAll('.dot')];
+  const tall = matchMedia('(max-aspect-ratio: 4/5)'), calm = matchMedia('(prefers-reduced-motion: reduce)');
   const cache = {};
-  // The other colours load once the page itself is done, so they never slow the first view down.
-  const preload = () => gels.forEach(g => { const i = new Image(); i.src = `img/dynamic/${g.dataset.key}.webp`; cache[g.dataset.key] = i; });
-  addEventListener('load', () => (window.requestIdleCallback || setTimeout)(preload));
-  function pick(gel, focus) {
-    gels.forEach(g => { const on = g === gel; g.setAttribute('aria-checked', on); g.tabIndex = on ? 0 : -1; });
-    const name = gel.querySelector('.name').textContent.trim();
-    photo.classList.add('swap');
-    setTimeout(() => {
-      photo.src = `img/dynamic/${gel.dataset.key}.webp`;
-      photo.alt = `Demo scene, a mountain lake at dusk, developed by Dynamic with ${name} leading`;
-      photo.classList.remove('swap');
-    }, 140);
-    readout.textContent = `LIVE · ${gel.dataset.read} · CONTRAST +46%`;
-    if (focus) gel.focus();
+  let turn = 0, touched = false;
+  const load = key => {
+    const src = `img/scene/${tall.matches ? 'tall' : 'wide'}-${key}.webp`;
+    if (!cache[src]) { const i = new Image(); i.src = src; cache[src] = i.decode().then(() => i); cache[src].catch(() => delete cache[src]); }
+    return cache[src];
+  };
+  async function pick(dot, focus) {
+    const mine = ++turn, key = dot.dataset.key;
+    dots.forEach(d => { const on = d === dot; d.setAttribute('aria-checked', on); d.tabIndex = on ? 0 : -1; });
+    now.textContent = key === 'original' ? 'Original' : `Dynamic, ${dot.getAttribute('aria-label')}`;
+    root.style.setProperty('--lead', key === 'original' ? '#f4f1ea' : dot.style.getPropertyValue('--c'));
+    if (focus) dot.focus();
+    let img; try { img = await load(key); } catch { return; }
+    if (mine !== turn) return;
+    // The new colour floods out from the dot that was picked.
+    const layer = img.cloneNode(); layer.className = 'layer'; layer.alt = ''; scene.append(layer);
+    const s = scene.getBoundingClientRect(), d = dot.getBoundingClientRect();
+    const x = d.left + d.width / 2 - s.left, y = d.top + d.height / 2 - s.top;
+    const r = Math.hypot(Math.max(x, s.width - x), Math.max(y, s.height - y));
+    const run = layer.animate(calm.matches ? [{ opacity: 0 }, { opacity: 1 }] : [{ clipPath: `circle(0px at ${x}px ${y}px)` }, { clipPath: `circle(${r}px at ${x}px ${y}px)` }],
+      { duration: calm.matches ? 200 : 1100, easing: 'cubic-bezier(.22, 1, .36, 1)' });
+    await run.finished; while (scene.querySelector('.layer') !== layer && scene.contains(layer)) scene.querySelector('.layer').remove();
   }
-  gels.forEach((g, i) => {
-    g.tabIndex = g.getAttribute('aria-checked') === 'true' ? 0 : -1;
-    g.addEventListener('click', () => pick(g));
-    g.addEventListener('keydown', e => {
-      const d = { ArrowDown: 1, ArrowRight: 1, ArrowUp: -1, ArrowLeft: -1 }[e.key];
-      if (d) { e.preventDefault(); pick(gels[(i + d + gels.length) % gels.length], true); }
+  dots.forEach((d, i) => {
+    d.tabIndex = i ? -1 : 0;
+    d.addEventListener('click', () => { touched = true; pick(d); });
+    d.addEventListener('keydown', e => {
+      const step = { ArrowDown: 1, ArrowRight: 1, ArrowUp: -1, ArrowLeft: -1 }[e.key];
+      if (step) { e.preventDefault(); touched = true; pick(dots[(i + step + dots.length) % dots.length], true); }
     });
+  });
+  tall.addEventListener('change', () => pick(dots.find(d => d.getAttribute('aria-checked') === 'true')));
+  addEventListener('load', () => {
+    // Show what a colour does once, then leave it to the visitor.
+    setTimeout(() => { if (!touched) pick(dots[1]); }, 900);
+    if (!(navigator.connection && navigator.connection.saveData)) setTimeout(() => dots.slice(1).forEach(d => load(d.dataset.key).catch(() => {})), 2200);
   });
   const ba = document.querySelector('.ba');
   ba.querySelector('input').addEventListener('input', e => ba.style.setProperty('--split', e.target.value));
